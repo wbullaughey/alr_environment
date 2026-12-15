@@ -29,9 +29,9 @@ begin
                                  Unit_Test_With_Database_And_Template);
       Debug          : Boolean renames
                         Ada_Lib.Options.Unit_Test.Ada_Lib_AUnit.Tester_Debug;
---    Nested_Program_Options
---                   : aliased Ada_Lib.Options.
---                      Unit_Test.Ada_Lib_Unit_Test_Nested_Options_Type;
+      Nested_Program_Options
+                     : aliased Ada_Lib.Options.Unit_Test.
+                        Ada_Lib_Unit_Test_Nested_Options_Type (False);
    begin
 --Debug := True;
       Log_Here (Debug);
