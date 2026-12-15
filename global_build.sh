@@ -91,7 +91,17 @@ function build () {
       fi
    #  echo building `pwd` BUILD_MODE $BUILD_MODE
 #     $SCRIPT_DIR/fix_alire_toml.sh alire.toml.source
-      COMMAND="alr $DEBUG_OPTIONS build -- -j10 -s -k -gnatE -vl -v $ALR_OPTIONS -XBUILD_MODE=$BUILD_MODE -largs"
+      case $PROGRAM in
+
+         *.adb | *.ads)  # a single source file: compile only that file
+            COMMAND="alr $DEBUG_OPTIONS build -- -c -u -k -gnatE -vl -v $ALR_OPTIONS -XBUILD_MODE=$BUILD_MODE $PROGRAM"
+            ;;
+
+         *)
+            COMMAND="alr $DEBUG_OPTIONS build -- -j10 -s -k -gnatE -vl -v $ALR_OPTIONS -XBUILD_MODE=$BUILD_MODE -largs"
+            ;;
+
+      esac
 
       output TRACE COMMAND $COMMAND
 #     echo pwd `pwd`
@@ -105,7 +115,7 @@ function build () {
       else
           echo "build Failed with STATUS $STATUS for $DIRECTORY"
           echo "RESULT $RESULT STATUS $STATUS"
-          exit
+          exit $STATUS
       fi
 
 #     if [[ -n "$NO_WARNINGS" ]]; then

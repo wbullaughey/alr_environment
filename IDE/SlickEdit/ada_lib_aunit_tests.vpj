@@ -22,7 +22,7 @@
                 ClearProcessBuffer="1"
                 Verbose="1"
                 Beep="1">
-                <Exec CmdLine="./build.sh aunit"/>
+                <Exec CmdLine="./build.sh aunit FALSE"/>
             </Target>
             <Target
                 Name="Build All"

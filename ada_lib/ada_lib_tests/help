@@ -1,4 +1,5 @@
 test_ada_lib
+main_task_00007F7B8B808800: [00:00:00] ada_lib-options-verification.adb:111 Ada_Lib.Options.Verification.Have_Ada_Lib_Nested_Verification_Options (0) result TRUE
 
 test_ada_lib command line options:
     -#                            : exclude trace checks              (Ada_Lib)
@@ -22,7 +23,7 @@ test_ada_lib command line options:
     -v                            : verbose                           (Ada_Lib)
     -x                            : exit on tests complete            (test_ada_lib)
     -@A <suites>                  : enable default disabled suites.   (test_ada_lib)
-    -@c                           : trace test condition              (Ada_Lib)
+    -@c                           : test condition (fewer cycles)     (Ada_Lib)
     -@d                           : driver suites                     (test_ada_lib)
     -@G <<TRACE OPTIONS>>         : trace flags.                      (GNOGA_Ada_Lib)
     -@i                           : indent trace                      (Ada_Lib)
