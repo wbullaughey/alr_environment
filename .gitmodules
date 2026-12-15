@@ -15,4 +15,4 @@
 [submodule "ada_lib"]
 	path = ada_lib
 	url = git@github.com:wbullaughey/ada_lib
-	branch = alr-env-merge-2026-12-15
+	branch = alr-env-pre-emailer-2026-12-15
