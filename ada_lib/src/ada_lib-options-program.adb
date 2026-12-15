@@ -667,7 +667,7 @@ return false;
          Ada_Lib.Help.Create_Option ('v', False, "", "verbose", Component,
             Ada_Lib.Help.Unmodified_Flag);
          Ada_Lib.Help.Create_Option (Test_Condition_Flag, False, "",
-            "trace test condition", Component, Ada_Lib.Help.Modifier);
+            "test condition (fewer cycles)", Component, Ada_Lib.Help.Modifier);
          Ada_Lib.Help.Create_Option ('i', False, "", "indent trace",
             Component, Ada_Lib.Help.Modifier);
          Ada_Lib.Help.Create_Option ('p', False, "",
