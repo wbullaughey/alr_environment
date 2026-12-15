@@ -1,6 +1,3 @@
-[submodule "ada_lib"]
-   path = ada_lib
-   url = git@github.com:wbullaughey/ada_lib
 [submodule "applications"]
    path = applications
    url = git@github.com:wbullaughey/applications
@@ -15,3 +12,7 @@
 	url = git@github.com:wbullaughey/gnoga
 [submodule "vendor/github.com/aws"]
 	url = git@github.com:wbullaughey/aws
+[submodule "ada_lib"]
+	path = ada_lib
+	url = git@github.com:wbullaughey/ada_lib
+	branch = alr-env-merge-2026-12-15
