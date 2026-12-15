@@ -108,6 +108,7 @@ not_implemented;
                   Verification_Nested_Options /= Null;
 
    begin
+log_here ("result " & result'img);
       return Option_Log (Result,
          Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or
             (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and not Result));
@@ -184,6 +185,7 @@ not_implemented;
          Tag_Name ("options", Options.all'tag) &
          Tag_Name (" nested options", Nested_Options.all'tag),
          Who & " " & Here);
+--    Ada.Assertions.Assert (Options.Verification_Nested_Options /= Null);
       Modifialbe_Verification_Options := Options;
       Modifialbe_Verification_Options.Verification_Nested_Options :=
          Nested_Options;
